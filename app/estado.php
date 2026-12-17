@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Tiempo real: las pantallas consultan aquí cada pocos segundos si hubo cambios. */
 require __DIR__ . '/includes/nucleo.php';
 header('Content-Type: application/json; charset=utf-8');

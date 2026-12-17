@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Cabecera y pie comunes. Admin: computador y celular. Trabajadora: diseño de celular. */
 
 function cabecera(string $titulo, string $activo = ''): void
