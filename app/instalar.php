@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Instalador: crea las tablas y las 3 cuentas iniciales.
  * Úsalo UNA sola vez. Después bórralo del servidor con WinSCP. */
 require __DIR__ . '/includes/nucleo.php';

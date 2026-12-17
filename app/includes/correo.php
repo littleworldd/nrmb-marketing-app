@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Correos a la administradora cuando una trabajadora sube, edita o elimina una historia.
  * Por defecto usa el envío de correo de alwaysdata (función mail de PHP).
  * Opcional: si en config.php defines SMTP_HOST, SMTP_PUERTO, SMTP_USUARIO y SMTP_CLAVE

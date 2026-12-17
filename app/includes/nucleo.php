@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Núcleo de NRMB: conexión, sesión, seguridad y reglas del negocio. */
 
 if (!is_file(__DIR__ . '/config.php')) {

@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Admin: configurar la meta diaria y el tema de cada trabajadora. */
 require __DIR__ . '/includes/nucleo.php';
 require __DIR__ . '/includes/plantilla.php';

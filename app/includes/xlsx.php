@@ -1,4 +1,5 @@
 <?php
+// © 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados. Prohibida su copia o uso sin autorización. Ver LICENSE.
 /* Generador simple de archivos Excel (.xlsx) sin librerías externas. */
 
 class XlsxSimple

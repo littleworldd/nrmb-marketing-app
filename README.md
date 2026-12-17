@@ -10,7 +10,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Responsive-1572B6?logo=css3&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-.htaccess-D22128?logo=apache&logoColor=white)
-![License](https://img.shields.io/badge/licencia-MIT-green)
+[![Licencia: Todos los derechos reservados](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-red)](LICENSE)
 
 [Ver presentación](https://littleworldd.github.io/nrmb-marketing-app/) · [Funcionalidades](#-funcionalidades) · [Tecnologías](#-tecnologías-y-lenguajes) · [Instalación](#-instalación)
 
@@ -121,6 +121,8 @@ app/
 
 ## 🚀 Instalación
 
+> ⚠️ **Solo para uso autorizado.** Estas instrucciones documentan cómo se instala el proyecto, pero no otorgan permiso para hacerlo. Instalar, copiar o usar este software requiere autorización escrita del autor (ver [LICENSE](LICENSE)).
+
 Requisitos: PHP 8+, MySQL/MariaDB y Apache (funciona en hosting compartido).
 
 ```bash
@@ -147,4 +149,8 @@ Desarrollado por **[@littleworldd](https://github.com/littleworldd)**.
 
 ## 📄 Licencia
 
-Distribuido bajo licencia [MIT](LICENSE).
+© 2026 Juan Pablo Caro Carrasco. Todos los derechos reservados.
+
+Este repositorio es público solo como portafolio: puedes ver el código, pero no copiarlo, modificarlo ni usarlo sin autorización escrita. El nombre y la marca del negocio cliente pertenecen a su dueño. Detalles en [LICENSE](LICENSE).
+
+Contacto: [@littleworldd](https://github.com/littleworldd)
