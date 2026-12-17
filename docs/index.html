@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NRMB · Gestión de Marketing Digital</title>
+<meta name="description" content="Aplicación web en PHP, MySQL y JavaScript para coordinar, revisar y medir la publicación diaria de historias en redes sociales.">
+<style>
+  :root { --azul:#1f3a5f; --azul2:#2c5282; --cafe:#7a5a44; --fondo:#f4f5f7; --texto:#1f2937; --suave:#6b7280; --borde:#e5e7eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--texto); background:var(--fondo); line-height:1.6; }
+  a { color:var(--azul2); }
+  .contenedor { max-width:1100px; margin:0 auto; padding:0 20px; }
+  header.hero { background:linear-gradient(135deg,var(--azul),var(--azul2)); color:#fff; padding:72px 0 96px; }
+  .logo { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:20px; }
+  .logo span { background:#fff; color:var(--azul); width:36px; height:36px; border-radius:9px; display:grid; place-items:center; }
+  .hero h1 { font-size:clamp(30px,5vw,48px); line-height:1.15; margin:28px 0 14px; max-width:760px; }
+  .hero p { font-size:19px; opacity:.9; max-width:680px; margin:0 0 28px; }
+  .botones { display:flex; flex-wrap:wrap; gap:12px; }
+  .boton { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:600; text-decoration:none; }
+  .boton.claro { background:#fff; color:var(--azul); }
+  .boton.borde { border:2px solid rgba(255,255,255,.6); color:#fff; }
+  .capturas { margin-top:-64px; display:grid; grid-template-columns:3fr 1fr; gap:24px; align-items:start; }
+  .capturas img { width:100%; border-radius:14px; box-shadow:0 20px 45px rgba(0,0,0,.18); background:#fff; display:block; }
+  .capturas .cel { max-height:640px; object-fit:cover; object-position:top; }
+  figcaption { text-align:center; color:var(--suave); font-size:14px; margin-top:10px; }
+  section { padding:64px 0 8px; }
+  h2 { font-size:28px; margin:0 0 8px; }
+  .sub { color:var(--suave); margin:0 0 28px; }
+  .grilla { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .tarjeta { background:#fff; border:1px solid var(--borde); border-radius:14px; padding:22px; }
+  .tarjeta h3 { margin:6px 0 6px; font-size:17px; }
+  .tarjeta p { margin:0; color:var(--suave); font-size:15px; }
+  .ico { font-size:26px; }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; }
+  .chip { background:#fff; border:1px solid var(--borde); border-radius:999px; padding:8px 16px; font-weight:600; font-size:15px; }
+  .pasos { counter-reset:p; list-style:none; padding:0; display:grid; gap:12px; }
+  .pasos li { background:#fff; border:1px solid var(--borde); border-radius:12px; padding:16px 18px 16px 60px; position:relative; }
+  .pasos li::before { counter-increment:p; content:counter(p); position:absolute; left:18px; top:14px; width:28px; height:28px; border-radius:50%; background:var(--azul); color:#fff; display:grid; place-items:center; font-weight:700; }
+  footer { margin-top:72px; padding:32px 0; border-top:1px solid var(--borde); color:var(--suave); font-size:14px; text-align:center; }
+  @media (max-width:760px) { .capturas { grid-template-columns:1fr; } .capturas .cel { max-width:300px; margin:0 auto; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="contenedor">
+    <div class="logo"><span>N</span>NRMB</div>
+    <h1>Gestión de marketing digital para equipos de ventas</h1>
+    <p>Aplicación web que coordina, revisa y mide la publicación diaria de historias en redes sociales de cada sucursal, con metas, aprobación de videos, tiempo real e informes.</p>
+    <div class="botones">
+      <a class="boton claro" href="https://github.com/littleworldd/nrmb-marketing-app">Ver código en GitHub</a>
+      <a class="boton borde" href="#funciones">Funcionalidades</a>
+    </div>
+  </div>
+</header>
+
+<div class="contenedor">
+  <div class="capturas">
+    <figure style="margin:0"><img src="img/panel-admin.png" alt="Panel de la administradora"><figcaption>Panel de la administradora</figcaption></figure>
+    <figure style="margin:0"><img class="cel" src="img/vista-trabajadora.png" alt="Vista de la trabajadora en celular"><figcaption>Vista de la trabajadora</figcaption></figure>
+  </div>
+
+  <section>
+    <h2>El problema</h2>
+    <p class="sub">Un negocio con varias sucursales exige a cada trabajadora un mínimo diario de historias en redes sociales. Controlarlo con planillas y mensajes era lento y poco confiable. NRMB centraliza el registro, la revisión y la medición en una sola app usada a diario desde el celular y el computador.</p>
+    <ol class="pasos">
+      <li>La trabajadora registra el enlace de cada historia publicada.</li>
+      <li>La administradora recibe un aviso y aprueba o rechaza el video con un motivo.</li>
+      <li>El avance hacia la meta se actualiza en tiempo real en todas las pantallas.</li>
+      <li>A las 23:59 el día se cierra solo y queda listo para estadísticas e informes.</li>
+    </ol>
+  </section>
+
+  <section id="funciones">
+    <h2>Funcionalidades</h2>
+    <p class="sub">Dos experiencias: escritorio para la administración y mobile-first para las trabajadoras.</p>
+    <div class="grilla">
+      <div class="tarjeta"><div class="ico">📊</div><h3>Panel en vivo</h3><p>Avance diario por trabajadora: aprobadas, por revisar, rechazadas y cuántas faltan.</p></div>
+      <div class="tarjeta"><div class="ico">✅</div><h3>Revisión de videos</h3><p>Aprobación y rechazo con motivo, individual o en lote.</p></div>
+      <div class="tarjeta"><div class="ico">🎯</div><h3>Metas y temas</h3><p>Meta diaria por persona y un tema del día para orientar el contenido.</p></div>
+      <div class="tarjeta"><div class="ico">🎉</div><h3>Eventos especiales</h3><p>Black Friday, Cyber Day y otros eventos suman historias extra a la meta.</p></div>
+      <div class="tarjeta"><div class="ico">📤</div><h3>Informes Excel y PDF</h3><p>Generados con código propio, sin librerías externas.</p></div>
+      <div class="tarjeta"><div class="ico">🔄</div><h3>Tiempo real</h3><p>Las pantallas se actualizan solas sin perder lo que se está escribiendo.</p></div>
+      <div class="tarjeta"><div class="ico">🌙</div><h3>Cierre automático</h3><p>Cierre diario a las 23:59, avisos de eventos y limpieza mensual.</p></div>
+      <div class="tarjeta"><div class="ico">✉️</div><h3>Avisos por correo</h3><p>Correos HTML a la administradora con cada movimiento.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tecnologías</h2>
+    <p class="sub">Construida desde cero, sin frameworks, para correr en un hosting compartido económico.</p>
+    <div class="chips">
+      <span class="chip">PHP 8</span><span class="chip">MySQL / SQL</span><span class="chip">PDO</span>
+      <span class="chip">JavaScript</span><span class="chip">HTML5</span><span class="chip">CSS3 responsive</span>
+      <span class="chip">Apache .htaccess</span><span class="chip">Generación de PDF y XLSX</span><span class="chip">SMTP</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Seguridad</h2>
+    <div class="grilla">
+      <div class="tarjeta"><h3>Contraseñas</h3><p>Hash bcrypt y sesión invalidada al cambiar la contraseña.</p></div>
+      <div class="tarjeta"><h3>Base de datos</h3><p>Consultas preparadas en toda la app contra inyección SQL.</p></div>
+      <div class="tarjeta"><h3>Formularios</h3><p>Token CSRF en cada envío y escape de toda salida HTML.</p></div>
+      <div class="tarjeta"><h3>Acceso</h3><p>Límite de intentos por IP, HTTPS obligatorio y cabeceras de seguridad.</p></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="contenedor">Desarrollado por <a href="https://github.com/littleworldd">@littleworldd</a> · Código abierto bajo licencia MIT · Capturas con datos de demostración</div>
+</footer>
+</body>
+</html>

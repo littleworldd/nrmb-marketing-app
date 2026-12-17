@@ -1,0 +1,23 @@
+# NRMB - configuración de Apache para alwaysdata
+Options -Indexes
+DirectoryIndex index.php
+
+# Proteger archivos sensibles
+<FilesMatch "\.(sql|md|log|ini|bak)$">
+  Require all denied
+</FilesMatch>
+
+# Forzar HTTPS (alwaysdata incluye certificado gratis)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "same-origin"
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
